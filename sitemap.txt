@@ -2655,6 +2655,7 @@ http://vcpkgx.com/details.html?package=robin-hood-hashing
 http://vcpkgx.com/details.html?package=llgi
 http://vcpkgx.com/details.html?package=mfl
 http://vcpkgx.com/details.html?package=opencv3
+http://vcpkgx.com/details.html?package=fluent-qt
 http://vcpkgx.com/details.html?package=minmea
 http://vcpkgx.com/details.html?package=json5-parser
 http://vcpkgx.com/details.html?package=influxdb-cxx
