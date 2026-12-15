@@ -65,6 +65,7 @@ http://vcpkgx.com/details.html?package=stescobedo92-stellar
 http://vcpkgx.com/details.html?package=reproc
 http://vcpkgx.com/details.html?package=libmavlike
 http://vcpkgx.com/details.html?package=kf5syntaxhighlighting
+http://vcpkgx.com/details.html?package=lidaixingchen-randx
 http://vcpkgx.com/details.html?package=simd
 http://vcpkgx.com/details.html?package=minhook
 http://vcpkgx.com/details.html?package=suitesparse-camd
