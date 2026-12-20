@@ -1653,6 +1653,7 @@ http://vcpkgx.com/details.html?package=getopt
 http://vcpkgx.com/details.html?package=cli
 http://vcpkgx.com/details.html?package=boost-tti
 http://vcpkgx.com/details.html?package=vk-bootstrap
+http://vcpkgx.com/details.html?package=field-reflection
 http://vcpkgx.com/details.html?package=tesults-cpp
 http://vcpkgx.com/details.html?package=boost-hof
 http://vcpkgx.com/details.html?package=zlib
