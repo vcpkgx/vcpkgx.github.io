@@ -2476,6 +2476,7 @@ http://vcpkgx.com/details.html?package=grpc
 http://vcpkgx.com/details.html?package=scenepic
 http://vcpkgx.com/details.html?package=libodb
 http://vcpkgx.com/details.html?package=hnswlib
+http://vcpkgx.com/details.html?package=glaurin-cest
 http://vcpkgx.com/details.html?package=matio
 http://vcpkgx.com/details.html?package=liblzf
 http://vcpkgx.com/details.html?package=lemon-parser-generator
