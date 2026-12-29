@@ -1725,6 +1725,7 @@ http://vcpkgx.com/details.html?package=openblas
 http://vcpkgx.com/details.html?package=itk
 http://vcpkgx.com/details.html?package=geo-utils-cpp
 http://vcpkgx.com/details.html?package=parson
+http://vcpkgx.com/details.html?package=kfilemetadata
 http://vcpkgx.com/details.html?package=scope-guard
 http://vcpkgx.com/details.html?package=boost-program-options
 http://vcpkgx.com/details.html?package=boost-mqtt5
