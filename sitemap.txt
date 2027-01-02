@@ -2290,7 +2290,6 @@ http://vcpkgx.com/details.html?package=vk-bootstrap
 http://vcpkgx.com/details.html?package=taglib
 http://vcpkgx.com/details.html?package=stringzilla
 http://vcpkgx.com/details.html?package=gst-rtsp-server
-http://vcpkgx.com/details.html?package=binlog
 http://vcpkgx.com/details.html?package=flashlight-sequence
 http://vcpkgx.com/details.html?package=ktextwidgets
 http://vcpkgx.com/details.html?package=xbyak
